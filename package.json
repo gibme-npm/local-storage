@@ -1,6 +1,6 @@
 {
   "name": "@gibme/local-storage",
-  "version": "24.0.0",
+  "version": "24.0.1",
   "description": "A simple local-storage helper",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
